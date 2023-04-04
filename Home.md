@@ -9,6 +9,7 @@
 6. `systemctl restart kubelet.service` -> reset kubelet
 7. `kubeadm token create --print-join-command` -> get command to run on worker to join it to master node (must be run on master)
 8. `systemctl status crio` -> info about CRI-O (Container Runtime Interface)
+9. `kubectl get services --all-namespaces` -> get all services
 
 ## Kubernetes cheet sheet
 A huge list of commands is also available [here](https://kubernetes.io/docs/reference/kubectl/cheatsheet/).
