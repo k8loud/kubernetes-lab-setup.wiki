@@ -9,3 +9,5 @@
 tar xvd <imgname.ova>
 openstack image create <imgname.ova> --container-format ova --disk-format vmdk --file <imgname.vmdk> --public --protected
 ```
+
+[Kubernetes requirements](https://docs.oracle.com/en/operating-systems/olcne/1.1/relnotes/hosts.html)
