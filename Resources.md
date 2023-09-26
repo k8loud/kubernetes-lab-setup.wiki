@@ -6,7 +6,7 @@
 
 [Create .vmdk image from .ova](https://www.youtube.com/watch?v=OO9Uh9bXm04&ab_channel=ZarigaTongy)
 ```
-tar xvd <imgname.ova>
+tar xvf <imgname.ova>
 openstack image create <imgname.ova> --container-format ova --disk-format vmdk --file <imgname.vmdk> --private
 ```
 
