@@ -7,7 +7,7 @@
 [Create .vmdk image from .ova](https://www.youtube.com/watch?v=OO9Uh9bXm04&ab_channel=ZarigaTongy)
 ```
 tar xvd <imgname.ova>
-openstack image create <imgname.ova> --container-format ova --disk-format vmdk --file <imgname.vmdk> --public --protected
+openstack image create <imgname.ova> --container-format ova --disk-format vmdk --file <imgname.vmdk> --private
 ```
 
 [Kubernetes requirements](https://docs.oracle.com/en/operating-systems/olcne/1.1/relnotes/hosts.html)
