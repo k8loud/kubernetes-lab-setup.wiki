@@ -11,3 +11,8 @@ openstack image create <imgname> --container-format ova --disk-format vmdk --fil
 ```
 
 [Kubernetes requirements](https://docs.oracle.com/en/operating-systems/olcne/1.1/relnotes/hosts.html)
+
+### user_data execution failure (Terraform)
+Check
+- /var/log/cloud-init.log
+- /var/log/cloud-init-output.log
